@@ -1,0 +1,6 @@
+{
+  "name": "PyStudio — Interactive Python Learning Studio",
+  "description": "A 16:9 interactive Python learning studio with 12 progressive lessons, live reference tables, clickable concepts, 12 everyday mini-projects, and an in-browser CPython 3.12 execution tracer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
